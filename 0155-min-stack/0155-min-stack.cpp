@@ -1,13 +1,22 @@
 class MinStack {
-private:
-    stack<pair<int, int>> st; // {value, current minimum}
-
 public:
-    MinStack() {}
+    MinStack() {
+        
+    }
+    typedef pair<int,int>P;
+    stack<P>st;
     
-    void push(int val) {
-        int minVal = st.empty() ? val : min(val, st.top().second);
-        st.push({val, minVal});
+    void push(int value) {
+        if(st.empty()){
+            st.push({value,value});
+        }else{
+            if(value<st.top().second){
+                st.push({value,value});
+            }else{
+                int minvalue = st.top().second;
+                st.push({value,minvalue});
+            }
+        }
     }
     
     void pop() {
@@ -23,3 +32,11 @@ public:
     }
 };
 
+/**
+ * Your MinStack object will be instantiated and called as such:
+ * MinStack* obj = new MinStack();
+ * obj->push(value);
+ * obj->pop();
+ * int param_3 = obj->top();
+ * int param_4 = obj->getMin();
+ */
