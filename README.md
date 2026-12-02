@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
 ## Binary Search
 |  |
@@ -64,4 +65,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0098-validate-binary-search-tree) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
+## Greedy
+|  |
+| ------- |
+| [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
 <!---LeetCode Topics End-->
