@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
+| [0118-pascals-triangle](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0118-pascals-triangle) |
 ## Binary Search
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
+| [0118-pascals-triangle](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0118-pascals-triangle) |
 ## Greedy
 |  |
 | ------- |
