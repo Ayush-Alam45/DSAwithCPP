@@ -23,12 +23,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0344-reverse-string) |
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0027-remove-element) |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
