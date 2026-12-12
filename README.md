@@ -36,11 +36,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
 | [0118-pascals-triangle](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0118-pascals-triangle) |
+| [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
+| [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 ## Matrix
 |  |
 | ------- |
@@ -101,5 +103,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+## Prefix Sum
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
