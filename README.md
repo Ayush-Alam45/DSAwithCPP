@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0344-reverse-string) |
 | [0394-decode-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0567-permutation-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Stack
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0567-permutation-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Prefix Sum
@@ -118,5 +120,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0424-longest-repeating-character-replacement) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
