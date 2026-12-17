@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0283-move-zeroes) |
+| [0724-find-pivot-index](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0724-find-pivot-index) |
 ## Binary Search
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
+| [0724-find-pivot-index](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0724-find-pivot-index) |
 ## Hash Table
 |  |
 | ------- |
