@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0027-remove-element) |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0118-pascals-triangle) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0239-sliding-window-maximum) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0231-power-of-two) |
 ## Binary Search Tree
 |  |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0239-sliding-window-maximum) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
