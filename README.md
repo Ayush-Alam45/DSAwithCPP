@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0076-minimum-window-substring) |
 | [0344-reverse-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0344-reverse-string) |
 | [0394-decode-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0394-decode-string) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0239-sliding-window-maximum) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0438-find-all-anagrams-in-a-string) |
