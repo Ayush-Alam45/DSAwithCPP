@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0118-pascals-triangle) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
+| [0238-product-of-array-except-self](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0560-subarray-sum-equals-k) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
+| [0238-product-of-array-except-self](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0724-find-pivot-index) |
 ## Hash Table
