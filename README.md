@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0704-binary-search) |
