@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0118-pascals-triangle) |
@@ -111,11 +112,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0118-pascals-triangle) |
 ## Greedy
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
+| [0055-jump-game](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0055-jump-game) |
 ## Linked List
 |  |
 | ------- |
