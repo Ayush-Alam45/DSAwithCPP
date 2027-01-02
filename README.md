@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0567-permutation-in-string) |
+| [0881-boats-to-save-people](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0881-boats-to-save-people) |
 ## Array
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0724-find-pivot-index) |
+| [0881-boats-to-save-people](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0881-boats-to-save-people) |
 ## Binary Search
 |  |
 | ------- |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0055-jump-game) |
+| [0881-boats-to-save-people](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0881-boats-to-save-people) |
 ## Linked List
 |  |
 | ------- |
@@ -186,4 +189,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0088-merge-sorted-array) |
+| [0881-boats-to-save-people](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0881-boats-to-save-people) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/Ayush-Alam45/DSAwithCPP/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
